@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Что в холодильнике?",
+    "slug": "chto-v-kholodilnike",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#F8F9FC" },
+    "android": { "adaptiveIcon": { "backgroundColor": "#F8F9FC" } },
+    "ios": { "supportsTablet": false }
+  }
+}
